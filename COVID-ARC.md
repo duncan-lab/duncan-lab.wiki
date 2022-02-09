@@ -1,1 +1,1 @@
-This is where all covid-arc information will go
+This is where all COVID-ARC information will go
