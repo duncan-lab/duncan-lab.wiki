@@ -1,1 +1,1 @@
-Back to [main page](https://github.com/duncan-lab/duncan-lab/wiki).
+Back to [home page](https://github.com/duncan-lab/duncan-lab/wiki).
