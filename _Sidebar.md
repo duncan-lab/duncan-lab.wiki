@@ -1,4 +1,4 @@
-# Duncan Lab
+# [Duncan Lab](https://github.com/duncan-lab/duncan-lab/wiki)
 ## General Information
 ### [About](https://github.com/duncan-lab/duncan-lab/wiki/General-Information)
 ## Current Projects
