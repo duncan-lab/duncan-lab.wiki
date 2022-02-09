@@ -1,4 +1,5 @@
 # Duncan Lab
+## General Information
 ## Current Projects
 ### [EpiBioS4Rx](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx) 
 * [MRI](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx-MRI)
