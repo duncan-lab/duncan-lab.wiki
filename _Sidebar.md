@@ -1,9 +1,9 @@
 [![](https://github.com/duncan-lab/duncan-lab/blob/213ff0f0813c2d0f60bf404aa0cf5f6f0e50c7ce/Screen%20Shot%202022-02-08%20at%205.11.54%20PM.png)](https://github.com/duncan-lab/duncan-lab/wiki)
-## General Information
-### [About](https://github.com/duncan-lab/duncan-lab/wiki/General-Information)
-## Current Projects
-### [EpiBioS4Rx](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx) 
+### _General Information_
+#### [About](https://github.com/duncan-lab/duncan-lab/wiki/General-Information)
+### _Current Projects_
+#### [EpiBioS4Rx](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx) 
 * [MRI](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx-MRI)
 * [EEG](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx-EEG)
-### [COVID-ARC](https://github.com/duncan-lab/duncan-lab/wiki/COVID-ARC)
-### [DABI](https://github.com/duncan-lab/duncan-lab/wiki/DABI)
+#### [COVID-ARC](https://github.com/duncan-lab/duncan-lab/wiki/COVID-ARC)
+#### [DABI](https://github.com/duncan-lab/duncan-lab/wiki/DABI)
