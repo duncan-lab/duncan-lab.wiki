@@ -1,11 +1,8 @@
 ## EpiBioS4Rx Publications from Duncan Lab Members
------
 
 ### Publications
-========
 
 * Faghihpirayesh R, Ruf S, La Rocca M, Garner R, Vespa P, Erdogmus D, Duncan D. Automatic detection of EEG epileptiform abnormalities in traumatic brain injury using deep learning. In: Sacristan E, Azpiroz J, Lavarello R, editors. Proceedings of the 43rd Annual International -Conference of the IEEE Engineering in Medicine and Biology Society; 2021 Nov 1-5; Virtual.
-_________
 
 * Akbar MN, Ruf S, La Rocca M, Garner R, Barisano G, Cua R, Vespa P, Erdogmus D, Duncan D. Machine learning classification of post-traumatic seizures using different diffusion MRI preprocessing pipelines. In: Proceedings of the MICCAI 2021 International Workshop on Computational Diffusion MRI; 2021 Oct 1; Virtual.
 
@@ -34,7 +31,6 @@ _________
 
 
 ### Publications in works 
------
 
 * Ruf S, La Rocca M, Garner R, Nieto-Castanon A, Vespa P, Monti M, Lutkenhoff E, Erdogmus D, Duncan D. Structural foundations of fMRI preprocessing in traumatic brain injury. Neuroimage Clin. Forthcoming 2021.
 
@@ -52,7 +48,7 @@ _________
 
 
 ### Posters and Abstracts
------
+--
  
 * Garner R, Sharma A, La Rocca M, Barisano G, Cua R, Bennett A, Nouaili N, Vesialou E, Khan A, Vespa P, Duncan D on behalf of the Epibios4Rx investigators. Characterizing phenotypic variability in the Epilepsy Bioinformatics Study for Antiepileptogenic Therapy (EpiBioS4Rx): establishing ground-truths for automated lesion segmentation [abstract]. Poster session presented at: Society for Neuroscience (SfN) Annual Meeting; 2021 Nov 13-16; Chicago, IL. 
 
