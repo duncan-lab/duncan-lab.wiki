@@ -2,9 +2,10 @@
 -----
 
 ### Publications
-====
+========
 
 * Faghihpirayesh R, Ruf S, La Rocca M, Garner R, Vespa P, Erdogmus D, Duncan D. Automatic detection of EEG epileptiform abnormalities in traumatic brain injury using deep learning. In: Sacristan E, Azpiroz J, Lavarello R, editors. Proceedings of the 43rd Annual International -Conference of the IEEE Engineering in Medicine and Biology Society; 2021 Nov 1-5; Virtual.
+_________
 
 * Akbar MN, Ruf S, La Rocca M, Garner R, Barisano G, Cua R, Vespa P, Erdogmus D, Duncan D. Machine learning classification of post-traumatic seizures using different diffusion MRI preprocessing pipelines. In: Proceedings of the MICCAI 2021 International Workshop on Computational Diffusion MRI; 2021 Oct 1; Virtual.
 
