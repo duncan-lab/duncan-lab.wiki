@@ -92,4 +92,4 @@
 * Duncan D, Barisano G, Toga AW, Law M. Paravascular spaces in post-traumatic epilepsy patients [abstract]. Poster session presented at: Organization of Human Brain Mapping (OHBM) 25th Annual Meeting; 2018 Jun 17-21; Singapore.
 
 -----
-#### [Click here](https://docs.google.com/document/d/1EUKrnkG78d8W-nBObvKi84RT9WOnss3tygHTYC4n8lg/edit?usp=sharing) to access a comprehensive list of all EpiBioS4Rx publications. 
+#### [Click here](https://docs.google.com/document/d/1EUKrnkG78d8W-nBObvKi84RT9WOnss3tygHTYC4n8lg/edit?usp=sharing) for a comprehensive list of all EpiBioS4Rx publications. 
