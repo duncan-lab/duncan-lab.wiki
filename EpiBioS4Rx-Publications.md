@@ -1,4 +1,6 @@
 ## **EpiBioS4Rx Publications from Duncan Lab Members**
+
+***
 * Publications
 * Publications in Works
 * Abstracts and Posters
@@ -90,3 +92,4 @@
 
 -----
 #### [Click here](https://docs.google.com/document/d/1EUKrnkG78d8W-nBObvKi84RT9WOnss3tygHTYC4n8lg/edit?usp=sharing) to access a comprehensive list of all EpiBioS4Rx publications. 
+<img width="688" alt="Screen Shot 2022-02-08 at 5 11 54 PM" src="https://user-images.githubusercontent.com/99224310/154189269-3f93b7b4-c5e0-4b20-8a03-6c0f9945effa.png">
