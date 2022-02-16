@@ -26,6 +26,8 @@
 
 * Duncan D, Vespa P, Pitkänen A, Braimah A, Lapinlampi N, Toga AW. Big data sharing and analysis to advance research in post-traumatic epilepsy. Neurobiol Dis. 2019 Mar;123:127-136. doi: 10.1016/j.nbd.2018.05.026. Epub 2018 Jun 1. PMID: 29864492; PMCID: PMC6274619.
 
+
+
 ## Publications in works 
 
 * Ruf S, La Rocca M, Garner R, Nieto-Castanon A, Vespa P, Monti M, Lutkenhoff E, Erdogmus D, Duncan D. Structural foundations of fMRI preprocessing in traumatic brain injury. Neuroimage Clin. Forthcoming 2021.
@@ -39,6 +41,8 @@
 * Sharma A, Cabeen R, Garner R, Duncan D. Identifying neuroimaging biomarkers of post traumatic epilepsy using neurite orientation dispersion and density imaging and machine learning. In Preparation
 
 * Yildiz I, Garner R, Lai M, Duncan D. Unsupervised seizure identification on EEG. In Preparation
+
+
 
 
 ## Posters and Abstracts
