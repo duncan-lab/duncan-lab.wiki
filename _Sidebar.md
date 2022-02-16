@@ -10,7 +10,7 @@
 ### **Current Projects**
 
 #### [EpiBioS4Rx](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx) 
-##### * [Publications](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx-Publications)
+** [Publications](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx-Publications)
 * [MRI](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx-MRI)
 * [EEG](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx-EEG)
 
