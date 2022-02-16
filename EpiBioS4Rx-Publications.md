@@ -1,6 +1,6 @@
-# EpiBioS4Rx Publications from Duncan Lab Members
+## EpiBioS4Rx Publications from Duncan Lab Members
 
-## Publications
+### Publications
 
 * Faghihpirayesh R, Ruf S, La Rocca M, Garner R, Vespa P, Erdogmus D, Duncan D. Automatic detection of EEG epileptiform abnormalities in traumatic brain injury using deep learning. In: Sacristan E, Azpiroz J, Lavarello R, editors. Proceedings of the 43rd Annual International -Conference of the IEEE Engineering in Medicine and Biology Society; 2021 Nov 1-5; Virtual.
 
@@ -30,7 +30,7 @@
 
 
 
-## Publications in works 
+### Publications in works 
 
 * Ruf S, La Rocca M, Garner R, Nieto-Castanon A, Vespa P, Monti M, Lutkenhoff E, Erdogmus D, Duncan D. Structural foundations of fMRI preprocessing in traumatic brain injury. Neuroimage Clin. Forthcoming 2021.
 
@@ -47,7 +47,7 @@
 
 
 
-## Posters and Abstracts
+### Posters and Abstracts
  
 * Garner R, Sharma A, La Rocca M, Barisano G, Cua R, Bennett A, Nouaili N, Vesialou E, Khan A, Vespa P, Duncan D on behalf of the Epibios4Rx investigators. Characterizing phenotypic variability in the Epilepsy Bioinformatics Study for Antiepileptogenic Therapy (EpiBioS4Rx): establishing ground-truths for automated lesion segmentation [abstract]. Poster session presented at: Society for Neuroscience (SfN) Annual Meeting; 2021 Nov 13-16; Chicago, IL. 
 
@@ -84,3 +84,5 @@
 * Barisano G, Garner R, Zhao L, Xu J, Patel P, Sepehrband F, Duncan D, Law M, Zimmerman L, Willyerd F, Monti M, Vespa P, Toga AW. Disrupted default mode network connectivity following traumatic brain injury: a resting-state fMRI study [abstract]. Poster session presented at: 12th Annual Meeting of the American Society of Functional Neuroradiology; 2018 Oct 15-17; Coronado, CA.
 
 * Duncan D, Barisano G, Toga AW, Law M. Paravascular spaces in post-traumatic epilepsy patients [abstract]. Poster session presented at: Organization of Human Brain Mapping (OHBM) 25th Annual Meeting; 2018 Jun 17-21; Singapore.
+
+#### [Click here](https://docs.google.com/document/d/1EUKrnkG78d8W-nBObvKi84RT9WOnss3tygHTYC4n8lg/edit?usp=sharing) to access a comprehensive list of all EpiBioS4Rx publications. 
