@@ -2,8 +2,8 @@
 
 ***
 * [Publications](#1-Publications)
-* [Publications in Works](#1-Publications-in-Works)
-* [Posters and Abstracts](#1-Posters-and-Abstracts)
+* [Publications in Works](#2-Publications-in-Works)
+* [Posters and Abstracts](#3-Posters-and-Abstracts)
 
 ### **Publications**
 
