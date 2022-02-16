@@ -4,6 +4,8 @@
 
 #### [About](https://github.com/duncan-lab/duncan-lab/wiki/General-Information)
 
+#### [Templates](https://github.com/duncan-lab/duncan-lab/wiki/Templates)
+
 ### **Current Projects**
 
 #### [EpiBioS4Rx](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx) 
