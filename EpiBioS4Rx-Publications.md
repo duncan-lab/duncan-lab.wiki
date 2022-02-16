@@ -1,10 +1,9 @@
 ## **EpiBioS4Rx Publications from Duncan Lab Members**
 
 ***
-* Publications
-* [Publications](### **Publications**)
-* Publications in Works
-* Abstracts and Posters
+* [Publications](#1-Publications)
+* [Publications in Works](#1-Publications-in-Works)
+* [Posters and Abstracts](#1-Posters-and-Abstracts)
 
 ### **Publications**
 
