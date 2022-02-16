@@ -3,7 +3,6 @@
 ### **General Information**
 
 #### [About](https://github.com/duncan-lab/duncan-lab/wiki/General-Information)
-
 #### [Templates](https://github.com/duncan-lab/duncan-lab/wiki/Templates)
 
 ### **Current Projects**
