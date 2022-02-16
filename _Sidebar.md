@@ -4,15 +4,13 @@
 * [About](https://github.com/duncan-lab/duncan-lab/wiki/General-Information)
 * [Templates](https://github.com/duncan-lab/duncan-lab/wiki/Templates)
 
-### **Current Projects**
-
-#### [EpiBioS4Rx](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx) 
+### [**EpiBioS4Rx**](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx)
 * [Publications](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx-Publications)
 * [MRI](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx-MRI)
 * [EEG](https://github.com/duncan-lab/duncan-lab/wiki/EpiBioS4Rx-EEG)
 
-#### [COVID-ARC](https://github.com/duncan-lab/duncan-lab/wiki/COVID-ARC)
+### [**COVID-ARC**](https://github.com/duncan-lab/duncan-lab/wiki/COVID-ARC)
 
-#### [DABI](https://github.com/duncan-lab/duncan-lab/wiki/DABI)
+### [**DABI**](https://github.com/duncan-lab/duncan-lab/wiki/DABI)
 
 
